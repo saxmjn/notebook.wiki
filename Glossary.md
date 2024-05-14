@@ -8,7 +8,13 @@
 ***
 ### Epoch
 ***
+### Erasure Coding
+***
+### Fraud Proofs
+***
 ### Gas
+***
+### KZG Commitments 
 ***
 ### Merkle Tree
 ***
@@ -23,3 +29,5 @@
 ### Transaction
 ***
 ### Validator
+***
+### Validity Proofs
