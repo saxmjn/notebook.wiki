@@ -5,6 +5,8 @@
 ***
 ### Distributed Hash Table (DHT)
 ***
+### Gas
+***
 ### Merkle Tree
 ****
 ### Node
