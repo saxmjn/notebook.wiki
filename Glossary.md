@@ -15,8 +15,10 @@
 ### Modular Blockchain
 ***
 ### Monolithic Blockchain
-****
+***
 ### Node
+***
+### Slashing
 ***
 ### Transaction
 ***
