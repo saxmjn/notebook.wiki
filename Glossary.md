@@ -18,11 +18,15 @@
 ***
 ### Merkle Tree
 ***
+### Mining
+***
 ### Modular Blockchain
 ***
 ### Monolithic Blockchain
 ***
 ### Node
+***
+### Oracles
 ***
 ### Slashing
 ***
